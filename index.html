@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSV Data Management Tool</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="app-header">
+    <h1>Advanced CSV Data Management Tool</h1>
+</header>
+
+<div class="container mt-4">
+
+    <!-- Upload -->
+    <div class="mb-4">
+        <label class="form-label">Upload CSV File</label>
+        <input type="file" id="fileInput" class="form-control" accept=".csv">
+    </div>
+
+    <!-- Download -->
+    <button class="btn btn-success mb-4" onclick="downloadFilteredCSV()">
+        ⬇ Download Filtered Data
+    </button>
+
+    <!-- ✅ TABLE FIRST -->
+    <div id="tableCard" class="card p-4 shadow mb-4">
+        <h4 class="text-center mb-3">CSV Data</h4>
+        <table class="table table-bordered">
+            <thead id="tableHead"></thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+    </div>
+
+    <!-- ✅ CHART CONTROLS -->
+    <div class="mb-3 text-center">
+        <label class="me-2 fw-bold">Chart Type:</label>
+        <select id="chartType" class="form-select d-inline w-auto" onchange="updateChart()">
+            <option value="bar">Bar Chart</option>
+            <option value="pie">Pie Chart</option>
+        </select>
+    </div>
+
+    <!-- ✅ VISUALIZATION -->
+    <div id="chartCard" class="card p-4 shadow">
+        <h4 class="text-center mb-3">📊 Data Visualization</h4>
+        <canvas id="dataChart"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+<footer class="app-footer">
+    © 2026 Advanced CSV Data Management Tool.
+</footer>
+</body>
+</html>
+``
